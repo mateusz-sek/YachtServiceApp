@@ -11,7 +11,10 @@ Aplikacja webowa klasy ERP/CRM wspierająca kompleksowe zarządzanie zleceniami 
 
 ## Podgląd aplikacji
 ### Dashboard analityczny (KPI i wykresy przychodów)
-<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/ab97e67b-06f7-415b-a872-b991ca1cd159" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/a5f41a6f-4363-46c8-a1bb-488d22db0869" />
+
+
+
 
 ### Baza klientów z dynamicznym wyszukiwaniem i autouzupełnianiem (AJAX / JSON)
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/eb51803a-6a47-47c7-8ab1-c3313ad86469" />
