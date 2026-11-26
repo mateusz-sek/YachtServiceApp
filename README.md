@@ -10,10 +10,22 @@ Aplikacja webowa klasy ERP/CRM wspierająca kompleksowe zarządzanie zleceniami 
 - **Testy automatyczne (PHPUnit):** Zestaw testów integracyjnych i jednostkowych (`php artisan test`) weryfikujących logikę rozliczeń finansowych, poprawność endpointu API oraz obsługę błędów.
 
 ## Podgląd aplikacji
-<img width="1024" height="502" alt="1" src="https://github.com/user-attachments/assets/acb64448-9859-489e-9d2b-59278309201c" />
-<img width="1000" height="490" alt="4" src="https://github.com/user-attachments/assets/945b05ae-037f-4730-8a76-4504586fe602" />
-<img width="1000" height="448" alt="3" src="https://github.com/user-attachments/assets/aa826045-a21a-42ca-a2cf-df2e3d3afddd" />
-<img width="998" height="863" alt="5" src="https://github.com/user-attachments/assets/ff89edab-8905-47a5-a428-c704a96113c0" />
+### Dashboard analityczny (KPI i wykresy przychodów)
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/ab97e67b-06f7-415b-a872-b991ca1cd159" />
+
+### Baza klientów z dynamicznym wyszukiwaniem i autouzupełnianiem (AJAX / JSON)
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/eb51803a-6a47-47c7-8ab1-c3313ad86469" />
+
+
+
+
+### Ewidencja zleceń serwisowych i eksport do PDF
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/9512a700-c729-48a9-890d-809422e7080d" />
+
+
+
+### Wygenerowana karta zlecenia serwisowego (DomPDF)
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/bf40f157-d485-4a27-ab91-c88f5f82c532" />
 
 
 
