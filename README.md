@@ -10,9 +10,10 @@ Aplikacja webowa klasy ERP/CRM wspierająca kompleksowe zarządzanie zleceniami 
 - **Testy automatyczne (PHPUnit):** Zestaw testów integracyjnych i jednostkowych (`php artisan test`) weryfikujących logikę rozliczeń finansowych, poprawność endpointu API oraz obsługę błędów.
 
 ## Podgląd aplikacji
-<img width="1024" height="502" alt="1" src="https://github.com/user-attachments/assets/acb64448-9859-489e-9d2b-59278309201c" /><img width="998" height="849" alt="2" src="https://github.com/user-attachments/assets/461a1aef-e5c0-45cc-af80-f62c29ac4c88" />
+<img width="1024" height="502" alt="1" src="https://github.com/user-attachments/assets/acb64448-9859-489e-9d2b-59278309201c" />
 <img width="1000" height="490" alt="4" src="https://github.com/user-attachments/assets/945b05ae-037f-4730-8a76-4504586fe602" />
 <img width="1000" height="448" alt="3" src="https://github.com/user-attachments/assets/aa826045-a21a-42ca-a2cf-df2e3d3afddd" />
+<img width="998" height="863" alt="5" src="https://github.com/user-attachments/assets/ff89edab-8905-47a5-a428-c704a96113c0" />
 
 
 
