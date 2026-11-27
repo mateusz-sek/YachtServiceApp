@@ -76,4 +76,40 @@ class YachtServiceTest extends TestCase
                      'data'
                  ]);
     }
+
+
+    public function test_ai_estimate_uses_external_api_when_key_is_configured(): void
+    {
+        putenv('GEMINI_API_KEY=fake-test-key');
+
+        \Illuminate\Support\Facades\Http::fake([
+            '://googleapis.com*' => \Illuminate\Support\Facades\Http::response([
+                'candidates' => [[
+                    'content' => [
+                        'parts' => [[
+                            'text' => '{"estimated_price": 3250, "breakdown": "Wymiana wirnika pompy oraz robocizna mechanika."}'
+                        ]]
+                    ]
+                ]]
+            ], 200),
+        ]);
+
+        $response = $this->postJson('/api/repairs/ai-estimate', [
+            'desc' => 'Wymiana pompy wody w silniku jachtowym',
+        ]);
+
+        $response->assertStatus(200)
+                 ->assertJson([
+                     'source' => 'gemini-ai',
+                     'estimated_price' => 3250,
+                 ]);
+
+        putenv('GEMINI_API_KEY');
+    }
+
+    public function test_ai_estimate_validates_empty_description(): void
+    {
+        $this->postJson('/api/repairs/ai-estimate', ['desc' => ''])
+             ->assertStatus(422);
+    }
 }

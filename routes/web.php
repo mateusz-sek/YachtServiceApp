@@ -66,6 +66,7 @@ Route::get('/repairs/history/autocompleteNameRepairsHistory', [HistoryController
 Route::get('/repairs/history/autocompleteNameShipRepairsHistory', [HistoryController::class, 'autocompleteNameShipRepairsHistory']);
 Route::get('/repairs/history/searchRepairHistory', [HistoryController::class, 'searchRepairHistory']);
 
+
 Route::get('/dashboard', [HistoryController::class, 'dashboard'])->name('dashboard');
 
 //----------------------
