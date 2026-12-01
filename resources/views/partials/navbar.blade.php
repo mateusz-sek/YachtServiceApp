@@ -22,6 +22,7 @@
             <a href="/repairs/history" id ='link' class="font-semibold text-gray-300 hover:text-indigo-400 transition duration-300 transform hover:scale-110">
                 Historia
             </a>
+            <a href="/parts" id="link" class="font-semibold text-indigo-300 hover:text-indigo-400 transition duration-300 transform hover:scale-110 flex items-center gap-1.5"><i class="fas fa-robot text-indigo-400"></i> Części AI</a>
             <a href="/dashboard" id ='link' class="font-semibold text-gray-300 hover:text-indigo-400 transition duration-300 transform hover:scale-110">
                 Statystyki
             </a>

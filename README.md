@@ -5,6 +5,7 @@ Aplikacja webowa klasy ERP/CRM wspierająca kompleksowe zarządzanie zleceniami 
 ## Główne funkcjonalności
 - **Ewidencja klientów, jachtów i zleceń (CRUD):** Pełne zarządzanie bazą kontrahentów, jednostek pływających oraz przypisanych do nich napraw z dynamicznym wyszukiwaniem i autouzupełnianiem (AJAX/JSON).
 - **Dashboard analityczny (KPI):** Podsumowanie liczby klientów, statków, przychodów oraz nieopłaconych zleceń wraz z wykresami miesięcznymi i rok do roku.
+- **Rozpoznawanie części ze zdjęcia & Web Scraping ofert (AI Vision):** Identyfikacja części jachtowych i tabliczek znamionowych ze zdjęcia (Gemini Vision API z lokalnym fallbackiem) oraz automatyczne wyszukiwanie ofert i cen w sklepach żeglarskich (DOMDocument/XPath scraping).
 - **Generowanie dokumentów PDF:** Automatyczny eksport kart zlecenia serwisowego do pliku PDF (`barryvdh/laravel-dompdf`) bezpośrednio z widoku tabeli napraw.
 - **REST API:** Własny endpoint JSON (`/api/repairs/unpaid`) zwracający listę nieopłaconych zleceń oraz łączną sumę zaległości finansowych.
 - **Testy automatyczne (PHPUnit):** Zestaw testów integracyjnych i jednostkowych (`php artisan test`) weryfikujących logikę rozliczeń finansowych, poprawność endpointu API oraz obsługę błędów.

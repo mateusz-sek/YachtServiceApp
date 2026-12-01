@@ -112,4 +112,17 @@ class YachtServiceTest extends TestCase
         $this->postJson('/api/repairs/ai-estimate', ['desc' => ''])
              ->assertStatus(422);
     }
+
+    public function test_parts_ai_page_renders_successfully(): void
+    {
+        $this->get('/parts')
+             ->assertStatus(200)
+             ->assertSee('Rozpoznawanie Części ze Zdjęcia');
+    }
+
+    public function test_parts_ai_requires_photo_or_part_name(): void
+    {
+        $this->post('/parts/estimate', [])
+             ->assertSessionHasErrors(['part_name', 'part_photo']);
+    }
 }

@@ -6,6 +6,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ShipsController;
 use App\Http\Controllers\RepairsController;
 use App\Http\Controllers\RepairPdfController;
+use App\Http\Controllers\AiEstimateController;
 use App\Models\Repair;
 
 Route::get('/', [HomeController::class, 'home']);
@@ -84,3 +85,8 @@ Route::get('/api/repairs/unpaid', function () {
         'data' => $unpaidRepairs
     ], 200);
 })->name('api.repairs.unpaid');
+
+//----------------------
+// WYCENA CZĘŚCI AI
+Route::get('/parts', [AiEstimateController::class, 'partsIndex'])->name('parts.index');
+Route::post('/parts/estimate', [AiEstimateController::class, 'partsEstimate'])->name('parts.estimate');
