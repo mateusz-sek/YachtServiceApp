@@ -147,24 +147,24 @@ public function dashboard()
 
         /* PRZYCHODY – BIEŻĄCY ROK */
         $incomeCurrentYear = Repair::select(
-                DB::raw('MONTH(pay_date) as month'),
+                DB::raw('CAST(strftime('%m', pay_date) AS INTEGER) as month'),
                 DB::raw('SUM(price) as total')
             )
             ->whereYear('pay_date', $currentYear)
             ->whereNotNull('pay_date')
-            ->groupBy(DB::raw('MONTH(pay_date)'))
-            ->orderBy(DB::raw('MONTH(pay_date)'))
+            ->groupBy(DB::raw('CAST(strftime('%m', pay_date) AS INTEGER)'))
+            ->orderBy(DB::raw('CAST(strftime('%m', pay_date) AS INTEGER)'))
             ->get();
 
         /* PRZYCHODY – POPRZEDNI ROK */
         $incomePreviousYear = Repair::select(
-                DB::raw('MONTH(pay_date) as month'),
+                DB::raw('CAST(strftime('%m', pay_date) AS INTEGER) as month'),
                 DB::raw('SUM(price) as total')
             )
             ->whereYear('pay_date', $previousYear)
             ->whereNotNull('pay_date')
-            ->groupBy(DB::raw('MONTH(pay_date)'))
-            ->orderBy(DB::raw('MONTH(pay_date)'))
+            ->groupBy(DB::raw('CAST(strftime('%m', pay_date) AS INTEGER)'))
+            ->orderBy(DB::raw('CAST(strftime('%m', pay_date) AS INTEGER)'))
             ->get();
 
         return view('repairs.dashboard', compact(
