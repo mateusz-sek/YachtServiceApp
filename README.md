@@ -1,6 +1,6 @@
 # YachtServiceApp (Laravel / PHP 8 / MySQL)
 
-> **Live Demo (Wersja produkcyjna online):** [https://onrender.com](https://onrender.com) *(pierwsze uruchomienie uśpionego kontenera trwa ok. 20–30 s)*
+> **Live Demo (Wersja produkcyjna online):** [https://yachtserviceapp.onrender.com](https://yachtserviceapp.onrender.com) *(pierwsze uruchomienie uśpionego kontenera trwa ok. 20–30 s)*
 
 Aplikacja webowa klasy ERP/CRM wspierająca kompleksowe zarządzanie zleceniami serwisowymi, flotą jachtów oraz rozliczeniami finansowymi w stoczni jachtowej.
 
